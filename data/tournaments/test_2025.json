@@ -1,0 +1,279 @@
+{
+  "name": "Test 2025",
+  "location": "Test Place",
+  "description": "",
+  "time_control": "bullet",
+  "start_date": "13-10-2025",
+  "end_date": "14-10-2025",
+  "number_of_rounds": 4,
+  "current_round": 4,
+  "completed": true,
+  "players": [
+    {
+      "name": "Tim",
+      "email": "t@y.vu",
+      "chess_id": "NG39713",
+      "birthday": "29-08-1957"
+    },
+    {
+      "name": "John Underwood",
+      "email": "shortmelvin@example.net",
+      "chess_id": "JW63361",
+      "birthday": "23-01-1921"
+    },
+    {
+      "name": "Shawn Key",
+      "email": "zbyrd@example.net",
+      "chess_id": "QZ98880",
+      "birthday": "05-08-1916"
+    },
+    {
+      "name": "Tyler Brown",
+      "email": "watersbob@example.net",
+      "chess_id": "QQ22510",
+      "birthday": "07-05-2001"
+    },
+    {
+      "name": "Whitney Hernandez",
+      "email": "rortiz@example.org",
+      "chess_id": "QF01697",
+      "birthday": "10-11-1921"
+    },
+    {
+      "name": "Jeff Boyer",
+      "email": "heatherbowman@example.net",
+      "chess_id": "BR95594",
+      "birthday": "06-01-1930"
+    }
+  ],
+  "rounds": [
+    {
+      "name": "Round 1",
+      "start_datetime": "13-10-2025 10:17",
+      "end_datetime": null,
+      "matches": [
+        {
+          "player1": {
+            "name": "Tim",
+            "email": "t@y.vu",
+            "chess_id": "NG39713",
+            "birthday": "29-08-1957"
+          },
+          "player2": {
+            "name": "Whitney Hernandez",
+            "email": "rortiz@example.org",
+            "chess_id": "QF01697",
+            "birthday": "10-11-1921"
+          },
+          "score1": 1,
+          "score2": 0
+        },
+        {
+          "player1": {
+            "name": "Shawn Key",
+            "email": "zbyrd@example.net",
+            "chess_id": "QZ98880",
+            "birthday": "05-08-1916"
+          },
+          "player2": {
+            "name": "Jeff Boyer",
+            "email": "heatherbowman@example.net",
+            "chess_id": "BR95594",
+            "birthday": "06-01-1930"
+          },
+          "score1": 1,
+          "score2": 0
+        },
+        {
+          "player1": {
+            "name": "Tyler Brown",
+            "email": "watersbob@example.net",
+            "chess_id": "QQ22510",
+            "birthday": "07-05-2001"
+          },
+          "player2": {
+            "name": "John Underwood",
+            "email": "shortmelvin@example.net",
+            "chess_id": "JW63361",
+            "birthday": "23-01-1921"
+          },
+          "score1": 1,
+          "score2": 0
+        }
+      ]
+    },
+    {
+      "name": "Round 2",
+      "start_datetime": "13-10-2025 10:19",
+      "end_datetime": null,
+      "matches": [
+        {
+          "player1": {
+            "name": "Tim",
+            "email": "t@y.vu",
+            "chess_id": "NG39713",
+            "birthday": "29-08-1957"
+          },
+          "player2": {
+            "name": "Shawn Key",
+            "email": "zbyrd@example.net",
+            "chess_id": "QZ98880",
+            "birthday": "05-08-1916"
+          },
+          "score1": 1,
+          "score2": 0
+        },
+        {
+          "player1": {
+            "name": "Tyler Brown",
+            "email": "watersbob@example.net",
+            "chess_id": "QQ22510",
+            "birthday": "07-05-2001"
+          },
+          "player2": {
+            "name": "Whitney Hernandez",
+            "email": "rortiz@example.org",
+            "chess_id": "QF01697",
+            "birthday": "10-11-1921"
+          },
+          "score1": 0,
+          "score2": 1
+        },
+        {
+          "player1": {
+            "name": "John Underwood",
+            "email": "shortmelvin@example.net",
+            "chess_id": "JW63361",
+            "birthday": "23-01-1921"
+          },
+          "player2": {
+            "name": "Jeff Boyer",
+            "email": "heatherbowman@example.net",
+            "chess_id": "BR95594",
+            "birthday": "06-01-1930"
+          },
+          "score1": 0.5,
+          "score2": 0.5
+        }
+      ]
+    },
+    {
+      "name": "Round 3",
+      "start_datetime": "13-10-2025 10:22",
+      "end_datetime": null,
+      "matches": [
+        {
+          "player1": {
+            "name": "Tim",
+            "email": "t@y.vu",
+            "chess_id": "NG39713",
+            "birthday": "29-08-1957"
+          },
+          "player2": {
+            "name": "Tyler Brown",
+            "email": "watersbob@example.net",
+            "chess_id": "QQ22510",
+            "birthday": "07-05-2001"
+          },
+          "score1": 1,
+          "score2": 0
+        },
+        {
+          "player1": {
+            "name": "Shawn Key",
+            "email": "zbyrd@example.net",
+            "chess_id": "QZ98880",
+            "birthday": "05-08-1916"
+          },
+          "player2": {
+            "name": "Whitney Hernandez",
+            "email": "rortiz@example.org",
+            "chess_id": "QF01697",
+            "birthday": "10-11-1921"
+          },
+          "score1": 1,
+          "score2": 0
+        },
+        {
+          "player1": {
+            "name": "John Underwood",
+            "email": "shortmelvin@example.net",
+            "chess_id": "JW63361",
+            "birthday": "23-01-1921"
+          },
+          "player2": {
+            "name": "Jeff Boyer",
+            "email": "heatherbowman@example.net",
+            "chess_id": "BR95594",
+            "birthday": "06-01-1930"
+          },
+          "score1": 1,
+          "score2": 0
+        }
+      ]
+    },
+    {
+      "name": "Round 4",
+      "start_datetime": "13-10-2025 10:24",
+      "end_datetime": null,
+      "matches": [
+        {
+          "player1": {
+            "name": "Tim",
+            "email": "t@y.vu",
+            "chess_id": "NG39713",
+            "birthday": "29-08-1957"
+          },
+          "player2": {
+            "name": "John Underwood",
+            "email": "shortmelvin@example.net",
+            "chess_id": "JW63361",
+            "birthday": "23-01-1921"
+          },
+          "score1": 1,
+          "score2": 0
+        },
+        {
+          "player1": {
+            "name": "Shawn Key",
+            "email": "zbyrd@example.net",
+            "chess_id": "QZ98880",
+            "birthday": "05-08-1916"
+          },
+          "player2": {
+            "name": "Tyler Brown",
+            "email": "watersbob@example.net",
+            "chess_id": "QQ22510",
+            "birthday": "07-05-2001"
+          },
+          "score1": 1,
+          "score2": 0
+        },
+        {
+          "player1": {
+            "name": "Whitney Hernandez",
+            "email": "rortiz@example.org",
+            "chess_id": "QF01697",
+            "birthday": "10-11-1921"
+          },
+          "player2": {
+            "name": "Jeff Boyer",
+            "email": "heatherbowman@example.net",
+            "chess_id": "BR95594",
+            "birthday": "06-01-1930"
+          },
+          "score1": 1,
+          "score2": 0
+        }
+      ]
+    }
+  ],
+  "player_points": {
+    "<Tim>": 4.0,
+    "<John Underwood>": 1.5,
+    "<Shawn Key>": 3.0,
+    "<Tyler Brown>": 1.0,
+    "<Whitney Hernandez>": 2.0,
+    "<Jeff Boyer>": 0.5
+  }
+}
